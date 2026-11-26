@@ -12,6 +12,8 @@
 
 QA Team Lead transitioning into software development and AI. Passionate about building smarter workflows, automating repetitive tasks, and turning complex problems into practical solutions. I believe great software starts with curiosity, quality, and continuous learning.
 
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=beafuentes-1%20%2F&theme=maroongold&hide_border=true&timezone=CST&date_format=M%20j%5B%2C%20Y%5D)](https://git.io/streak-stats)
+
 🔭 &nbsp;I'm currently working on **AI-powered automation projects, QA workflow optimization, and personal finance tools.**  
 🌱 &nbsp;I'm currently learning **Python, software development, AI integration, test automation, and Git/GitHub.**  
 👯 &nbsp;I'm looking to collaborate on **Open-source projects involving AI, Python, automation, and software testing.**  
