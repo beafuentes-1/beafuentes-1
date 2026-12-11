@@ -12,7 +12,7 @@
 
 QA Team Lead transitioning into software development and AI. Passionate about building smarter workflows, automating repetitive tasks, and turning complex problems into practical solutions. I believe great software starts with curiosity, quality, and continuous learning.
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=beafuentes-1%20%2F&theme=maroongold&hide_border=true&timezone=CST&date_format=M%20j%5B%2C%20Y%5D)](https://git.io/streak-stats)
+[![GitHub Streak](profile/streak.svg)](https://git.io/streak-stats)
 
 🔭 &nbsp;I'm currently working on **AI-powered automation projects, QA workflow optimization, and personal finance tools.**  
 🌱 &nbsp;I'm currently learning **Python, software development, AI integration, test automation, and Git/GitHub.**  
@@ -59,7 +59,7 @@ QA Team Lead transitioning into software development and AI. Passionate about bu
 ### 🔗 Connect With Me
 
 <p align="left">
-  <a href="https://linkedin.com/in/www.linkedin.com/in/ beatriz-fuentes-8043b0b1"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/beatriz-fuentes-8043b0b1"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://x.com/beatrizsaraife?s=11"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://x.com/beatrizsaraife?s=11"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="mailto:saricarias@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
